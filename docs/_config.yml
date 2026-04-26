@@ -2,6 +2,12 @@ title: WoTLK Modding Wiki
 description: WoTLK Development and mods
 remote_theme: wotlkdev/wiki
 
+# Multi-language support
+languages:
+  en: "English"
+  zh-CN: "中文"
+default_lang: en
+
 # Theme settings:
 #site_author: Carlos Pereira Atencio
 repo_url: "https://github.com/wotlkdev/wiki"

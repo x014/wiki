@@ -102,7 +102,7 @@
     let navbar = document.getElementById('left_navbar')
 
     let all_children = {}
-    navbar.childNodes.forEach((child)=>{
+    navbar.childNodes.forEach(function(child) {
         if(child.nodeType == 1)
         {
             all_children[child.id.split('section_').join('')] = child
@@ -134,6 +134,12 @@
     restore_child('dbc');
     restore_child('sql');
     restore_child('communities');
+    
+    // Add language sections from config
+    const languages = ['zh-CN'];
+    languages.forEach(function(lang) {
+        restore_child(lang);
+    });
 
     for(let child in all_children)
     {

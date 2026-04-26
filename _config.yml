@@ -15,3 +15,8 @@ sticky_navigation: true
 prev_next_buttons_location: both
 search_enabled: false
 hljs_style: github-gist
+
+# Language settings
+languages:
+  - en
+  - zh-CN

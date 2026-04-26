@@ -3,6 +3,13 @@
       {%- if site.repo_url %}
         <a href="{{ site.repo_url }}" class="fa fa-github" target="_blank" style="float: left; color: #fcfcfc"> GitHub</a>
       {%- endif %}
+      <span style="margin-left: 15px">
+        {%- if page.url contains '/zh-CN/' %}
+          <a href="{{ page.url | replace: '/zh-CN/', '/' }}" style="color: #fcfcfc">English</a>
+        {%- else %}
+          <a href="/wiki/zh-CN/" style="color: #fcfcfc">中文</a>
+        {%- endif %}
+      </span>
       {%- if previous_page %}
         <span><a href="{{ previous_page.url | absolute_url }}" style="color: #fcfcfc;">&laquo; Previous</a></span>
       {%- endif %}
